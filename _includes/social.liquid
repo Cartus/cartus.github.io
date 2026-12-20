@@ -43,6 +43,24 @@
 {% if site.github_username %}
   <a href="https://github.com/{{ site.github_username }}" title="GitHub"><i class="fa-brands fa-github"></i></a>
 {% endif %}
+<a href="https://www.xiaohongshu.com/user/profile/61d1d9b6000000001000f744" title="小红书 (Xiaohongshu)" aria-label="小红书 (Xiaohongshu)">
+  <svg width="1em" height="1em" viewBox="0 0 64 64" aria-hidden="true" style="vertical-align: -0.125em">
+    <style>
+      .xiaohongshu-icon { fill: var(--global-text-color); transition: fill 0.2s ease-in-out; }
+      a:hover .xiaohongshu-icon, a:focus-visible .xiaohongshu-icon { fill: var(--global-theme-color); }
+    </style>
+    <mask id="xiaohongshu-wordmark">
+      <rect width="64" height="64" fill="white"/>
+      <g fill="none" stroke="black" stroke-width="3.3" stroke-linejoin="round">
+        <path d="M8 27 Q8 34 5 39 M13 21 V40 Q13 42 9 41 M18 27 Q18 34 21 39"/>
+        <path d="M29 21 L24 30 H30 M31 26 L24 37 L31 35 M23 42 L32 40 M32 24 H42 M37 24 V40 M31 41 H43"/>
+        <path d="M44 25 H54 Q56 25 56 27 V32 M43 32 H58 Q60 32 60 34 V39 Q60 42 55 41 M49 21 V43"/>
+      </g>
+      <circle cx="59.5" cy="23" r="1.8" fill="black"/>
+    </mask>
+    <rect class="xiaohongshu-icon" x="1" y="1" width="62" height="62" rx="15" mask="url(#xiaohongshu-wordmark)"/>
+  </svg>
+</a>
 {% if site.linkedin_username %}
   <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
 {% endif %}
