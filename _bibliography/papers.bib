@@ -1,6 +1,78 @@
 ---
 ---
 
+@inproceedings{xu2027mosaic,
+  abbr={ICLR},
+  title={Mosaic: Multi-Session Agentic Reinforcement Learning},
+  author={Yilong Xu and Minrui Xu and Xinyu Zhou and Xiang Long and Haochen Tan†‡ and Zhijiang Guo†},
+  booktitle={ICLR},
+  year={2027},
+  html = {https://arxiv.org/abs/2610.22174},
+  code = {https://github.com/LARK-AI-Lab/Mosaic},
+  website = {https://lark-ai-lab.github.io/Mosaic/},
+  selected = {true},
+  preview = {Mosaic.png},
+  annotation = {† denotes Corresponding Author. ‡ denotes Project Leader.},
+  abstract = {Most existing agentic reinforcement learning methods assume single-session trajectories, where interaction proceeds within one continuously accumulated context. However, agentic techniques such as context compaction and subagent forking may produce trajectories spanning multiple sessions, creating a mismatch between the single-session training assumption and inference-time execution. Therefore, we introduce Multi-Session Agentic Reinforcement Learning, a more general setting that supports an arbitrary number of sessions within a trajectory. Under this setting, a widely adopted method is to broadcast trajectory-level advantages to all sessions, but this does not distinguish contributions from various sessions or guide session allocation within trajectories. To address this issue, we propose Mosaic, a multi-session agentic RL method with critic-free hierarchical optimization. At the trajectory level, it incorporates session-usage signals into advantage estimation. At the session level, it shapes each session's advantage according to the estimated marginal contribution. Experiments on BrowseComp with Qwen3.5-4B show that Mosaic outperforms broadcasting in both context compaction and subagent forking scenarios while using fewer sessions on average. Further analyses show that our method achieves improvements in session utility and allocation, which we suggested is a promising target for future advances in multi-session agentic RL.}
+}
+
+@inproceedings{wang2027specagent,
+  abbr={ICLR},
+  title={Trajectory-Level Speculation with Semantic Verification for Tool-Using Agents},
+  author={Zilin Wang and Yinhong Liu†‡ and Chao Chen and Qun Liu and Zhijiang Guo†},
+  booktitle={ICLR},
+  year={2027},
+  html = {https://arxiv.org/abs/2610.21463},
+  code = {https://github.com/LARK-AI-Lab/SpecAgent},
+  website = {https://lark-ai-lab.github.io/specagent.github.io/},
+  selected = {true},
+  preview = {SpecAgent.png},
+  annotation = {† denotes Corresponding Author. ‡ denotes Project Leader.},
+  abstract = {Large language model agents solve tasks through long sequences of tool calls, and the prevailing design has a single strong model generate every step, although many steps are routine enough for a much smaller model. Existing ways of sharing this work keep the strong model as the generator: routers and collaborative agents decide which model handles each query or step, and speculative methods check a small model's drafts one step at a time, usually against the strong model's own action. We introduce SpecAgent, a collaboration protocol that turns the strong model from the author of each step into a reviewer of steps drafted by a weak model. The weak model executes read-only tool calls as it drafts, so that every step is grounded in real observations, and holds the first action that would modify the environment. The strong model then verifies the drafted segment in a single prefill pass, commits the longest prefix it judges semantically valid, and repairs the first rejected step. Because verification replaces autoregressive decoding with parallel prefill, the strong model decodes only short verdicts and occasional repairs rather than every step. On τ^2-Bench, SpecAgent comes within one point of the strong model's success rate while roughly halving memory traffic and wall time, and on AutomationBench and VitaBench it recovers 44-75% of the quality gap while lowering both. In an edge-cloud deployment on MCP-Atlas with three cloud models, it closes 53-75% of the weak-strong quality gap while the strong model generates at most half as many tokens. These results suggest that a strong model need not author every step of an agent: reviewing grounded drafts retains most of its quality while cutting both latency and memory traffic.}
+}
+
+@inproceedings{liu2027toolschemaspace,
+  abbr={ICLR},
+  title={Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias},
+  author={Yinhong Liu and Zhili Tan and Zilin Wang and Zhijiang Guo},
+  booktitle={ICLR},
+  year={2027},
+  html = {https://arxiv.org/abs/2609.34971},
+  code = {https://github.com/williamLyh/ToolSchemaSpace},
+  website = {https://lark-lab-hkustgz.github.io/blog/tool-schema-bias/},
+  selected = {false},
+  preview = {ToolSchemaSpace.png},
+  abstract = {Large Language Models (LLMs) have shown strong performance on tool-use agentic tasks when given a fixed tool schema. Yet a tool schema is not the action space of an agent; it is merely one interface representation of it. The same executable action can be exposed through many different, functionally equivalent tool definitions, and an agent that has truly learned a task should behave consistently across them. We show that current agents often do not, a phenomenon we term schema bias. To study this systematically, we introduce an executable transformation framework that rewrites a native tool schema using nine operators, including merging and splitting tools, altering how a single tool is expressed, and distributing one action across several dependent calls. The tasks, executable actions, and reachable states remain fixed, so any change in success is attributable to the interface alone. Evaluating eleven LLMs, including two closed models, on up to 32 schema variants, we ask how large schema bias is, how it manifests, whether the difficulty of a schema variant can be predicted without a full evaluation, and whether training removes it. We find that schema bias is substantial even for the newest models: success rates range from complete failure to 97% depending solely on the schema. To reliably estimate schema difficulty, it requires running a small sample of the target queries. Training repairs a schema variant only when that variant appears in the training data.}
+}
+
+@inproceedings{wang2027auxspec,
+  abbr={ICLR},
+  title={AuXSpec: Learning to Autoformalize Program Specifications via Executable Postconditions},
+  author={Haocheng Wang* and Weixuan Yuan* and Florian Hübler and Yinya Huang and Zhijiang Guo and Sorrachai Yingchareonthawornchai and Rasmus Kyng†},
+  booktitle={ICLR},
+  year={2027},
+  html = {https://arxiv.org/abs/2611.21421},
+  website = {https://auxspec.org},
+  data = {https://huggingface.co/collections/eth-algopt/auxspec},
+  selected = {false},
+  preview = {AuXSpec.png},
+  annotation = {* denotes Equal Contribution. † denotes Corresponding Author.},
+  abstract = {Formal specifications define intended program behavior and underpin verification, but writing them in theorem provers such as Lean is slow and expertise-intensive, making specification a major bottleneck to scaling formally correct code. Autoformalization from natural-language problems is promising, yet training specification models requires scalable feedback on whether generated specifications capture intended behavior. Prior approaches obtain this feedback through explicit proofs or separately implemented code with formal correspondence proofs, both expensive. We introduce AuXSpec, a Lean framework that pairs declarative postconditions with executable counterparts, obtained through type class resolution when possible and otherwise defined separately with an equivalence proof. Test cases can then evaluate declarative specifications by execution, letting us use agreement as a reinforcement-learning reward. Using AuXSpec, we synthesize 3,037 LeetCode problems and expand training to 19.5K samples through expert iteration on Codeforces. Experiments show that training Qwen3.5-9B and Qwen3.8-27B with the execution-based reward improves SpecGen pass@4 on AuXSpec-Test 0.7% → 82.7% and 14.3% → 84.3%, and the 27B model outperforms all frontier models. On the out-of-domain Verina benchmark with its original prompts, both models improve 7.0% → 90.5% and 21.9% → 90.5% and surpass VeriSpecGen-30B-A3B, the prior state of the art among open-source specification models, on pass@1 (theirs 47.6% vs. ours 73.7% and 84.5%) and pass@4 (theirs 63.9% at pass@10 vs. ours 90.5%). We release the weights of the trained 9B and 27B models and the 3,037 problems with test cases, including the 300-problem AuXSpec-Test benchmark with expert review and correctness proofs for future evaluation.}
+}
+
+@inproceedings{wang2027doublefree,
+  abbr={ICLR},
+  title={DoubleFree: Exploiting Exploration History for Rollout-Free Multi-Task LLMs Training},
+  author={Yingping Wang and Min Cai and Chenyu Yuan and Xi Ye and Zhijiang Guo and Jiayi Huang†},
+  booktitle={ICLR},
+  year={2027},
+  html = {https://arxiv.org/abs/2610.34272},
+  selected = {false},
+  preview = {DoubleFree.png},
+  annotation = {† denotes Corresponding Author.},
+  abstract = {Multi-task post-training can develop domain specialists through independent reinforcement learning (RL) and consolidate their capabilities through multi-teacher on-policy distillation (MOPD). However, standard MOPD generates on-policy student responses and keeps multiple teachers online throughout consolidation, introducing substantial system costs. We view this pipeline as domain-wise exploration followed by cross-domain exploitation. Domain RL produces not only the final specialists, but also the trajectories collected throughout their training. Existing methods primarily use the former while leaving the latter underutilized. We introduce DoubleFree, which reuses these historical trajectories for rollout-free consolidation and precomputes teacher supervision for online-teacher-free student training. To understand why this works, we analyze when updates from historical trajectories can approximate on-policy distillation updates and how combining trajectories across exploration stages can better support an evolving student. DoubleFree requires only minimal changes to existing post-training frameworks. Across math, code, and instruction following on Qwen3-4B, Qwen3-8B, and SmolLM3-3B, DoubleFree achieves 2.99-5.75× consolidation speedups and reduces GPU-hours by 80.9-90.1%, while maintaining comparable multi-domain performance.}
+}
+
 @inproceedings{li2026sas,
   abbr={NeurIPS},
   title={SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking},
@@ -149,7 +221,7 @@
   year={2026},
   html       = {https://arxiv.org/pdf/2602.03249},
   code       = {https://github.com/yangzhch6/Accordion-Thinking},
-  selected   = {true},
+  selected   = {false},
   preview = {Accordion.png},
   abstract = {Scaling test-time compute via long Chain-ofThought unlocks remarkable gains in reasoning capabilities, yet it faces practical limits due to the linear growth of KV cache and quadratic attention complexity. In this paper, we introduce Accordion-Thinking, an end-to-end framework where LLMs learn to self-regulate the granularity of the reasoning steps through dynamic summarization. This mechanism enables a Fold inference mode, where the model periodically summarizes its thought process and discards former thoughts to reduce dependency on historical tokens. We apply reinforcement learning to incentivize this capability further, uncovering a critical insight: the accuracy gap between the highly efficient Fold mode and the exhaustive Unfold mode progressively narrows and eventually vanishes over the course of training. This phenomenon demonstrates that the model learns to encode essential reasoning information into compact summaries, achieving effective compression of the reasoning context. Our Accordion-Thinker demonstrates that with learned self-compression, LLMs can tackle complex reasoning tasks with minimal dependency token overhead without compromising solution quality, and it achieves a 3x throughput while maintaining accuracy on a 48GB GPU memory configuration, while the structured step summaries provide a human-readable account of the reasoning process.}
 }
@@ -509,7 +581,7 @@
   booktitle={ICML (Spotlight)},
   year={2025},
   html       = {https://arxiv.org/pdf/2410.02205},
-  selected   = {true},
+  selected   = {false},
   preview = {AlignLogic.png},
   abstract = {Recent research in Large Language Models (LLMs) has shown promising progress related to LLM alignment with human preferences. LLM-empowered decision-making systems are expected to be predictable, reliable and trustworthy, which implies being free from paradoxes or contradictions that could undermine their credibility and validity. However, LLMs still exhibit inconsistent and biased behaviour when making decisions or judgements. In this work, we focus on studying logical consistency of LLMs as a prerequisite for more reliable and trustworthy systems. Logical consistency ensures that decisions are based on a stable and coherent understanding of the problem, reducing the risk of erratic or contradictory outputs. We first propose a universal framework to quantify the logical consistency via three fundamental proxies: transitivity, commutativity and negation invariance. We then evaluate logical consistency, using the defined measures, of a wide range of LLMs, demonstrating that it can serve as a strong proxy for overall robustness. Additionally, we introduce a data refinement and augmentation technique that enhances the logical consistency of LLMs without sacrificing alignment to human preferences. It augments noisy and sparse pairwise-comparison annotations by estimating a partially or totally ordered preference rankings using rank aggregation methods. Finally, we show that logical consistency impacts the performance of LLM-based logic-dependent algorithms, where LLMs serve as logical operators.}
 }
@@ -523,7 +595,7 @@
   year={2025},
   html       = {https://arxiv.org/pdf/2410.10209},
   code       = {https://github.com/huangd1999/Effi-Code},
-  selected   = {true},
+  selected   = {false},
   preview = {EffiCode.png},
   annotation   = {* denotes Equal Contribution. † denotes Corresponding Author.},
   abstract = {As the use of large language models (LLMs) for code generation becomes more prevalent in software development, it is critical to enhance both the efficiency and correctness of the generated code. Existing methods and models primarily focus on the correctness of LLM-generated code, ignoring efficiency. In this work, we present Effi-Code, an approach to enhancing code generation in LLMs that can improve both efficiency and correctness. We introduce a Self-Optimization process based on Overhead Profiling that leverages open-source LLMs to generate a high-quality dataset of correct and efficient code samples. This dataset is then used to fine-tune various LLMs. Our method involves the iterative refinement of generated code, guided by runtime performance metrics and correctness checks. Extensive experiments demonstrate that models fine-tuned on the Effi-Code show significant improvements in both code correctness and efficiency across task types. For example, the pass@1 of DeepSeek-Coder-6.7B-Instruct generated code increases from \textbf{43.3\%} to \textbf{76.8\%}, and the average execution time for the same correct tasks decreases by \textbf{30.5\%}. Effi-Code offers a scalable and generalizable approach to improving code generation in AI systems, with potential applications in software development, algorithm design, and computational problem-solving. }
@@ -697,7 +769,7 @@
   year={2024},
   preview={MrBen.png},
   booktitle={NeurIPS},
-  selected={true},
+  selected={false},
   annotation={† denotes Corresponding Author.},
   html={https://arxiv.org/pdf/2406.13975v1},
   code={https://github.com/dvlab-research/Mr-Ben},
@@ -715,7 +787,7 @@
   annotation = {* denotes Equal Contribution.},
   html       = {https://arxiv.org/pdf/2404.19245},
   code       = {https://github.com/Clin0212/HydraLoRA},
-  selected   = {true},
+  selected   = {false},
   preview = {HydraLora.png},
   abstract = {Adapting Large Language Models (LLMs) to new tasks through fine-tuning has been made more efficient by the introduction of Parameter-Efficient Fine-Tuning (PEFT) techniques, such as LoRA. However, these methods often underperform compared to full fine-tuning, particularly in scenarios involving complex datasets. This issue becomes even more pronounced in complex domains, highlighting the need for improved PEFT approaches that can achieve better performance. Through a series of experiments, we have uncovered two critical insights that shed light on the training and parameter inefficiency of LoRA. Building on these insights, we have developed HydraLoRA, a LoRA framework with an asymmetric structure that eliminates the need for domain expertise. Our experiments demonstrate that HydraLoRA outperforms other PEFT approaches, even those that rely on domain knowledge during the training and inference phases.}
 }
@@ -845,7 +917,7 @@
   html       = {https://arxiv.org/pdf/2401.15042.pdf},
   code       = {https://github.com/Namco0816/ProxyQA},
   website    = {https://proxy-qa.com/},
-  selected   = {true},
+  selected   = {false},
   preview = {ProxyQA.png},
   abstract = {Large Language Models (LLMs) have succeeded remarkably in understanding long-form contents. However, exploring their capability for generating long-form contents, such as reports and articles, has been relatively unexplored and inadequately assessed by existing benchmarks. The prevalent evaluation methods, which predominantly rely on crowdsourcing, are recognized for their labor-intensive nature and lack of efficiency, whereas automated metrics, such as the ROUGE score, demonstrate discordance with human judgment criteria. In this paper, we propose ProxyQA, an innovative framework dedicated to assessing long-text generation. ProxyQA comprises in-depth human-curated meta-questions spanning various domains, each accompanied by specific proxy-questions with pre-annotated answers. LLMs are tasked to generate extensive content in response to these meta-questions, by engaging an evaluator and incorporating the generated texts as contextual background, ProxyQA assesses the generated content{'}s quality through the evaluator{'}s accuracy in addressing the proxy-questions. We examine multiple LLMs, emphasizing ProxyQA{'}s demanding nature as a high-quality assessment tool. Human evaluation demonstrates that the proxy-question method is notably self-consistent and aligns closely with human evaluative standards. The dataset and leaderboard is available at \url{https://proxy-qa.com}.}
 }
