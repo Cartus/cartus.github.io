@@ -6,7 +6,13 @@ permalink: /news/announcement_2/
 related_posts: false
 ---
 
-We are actively seek strong and motivated MPhil/PhD students to join our group! We would greatly appreciate it if interested applicants could read the guidelines below and submit their applications via email as instructed. 
+### Before You Email
+
+I do not offer China Scholarship Council (CSC) scholarships or issue acceptance letters. The university's admissions committee makes all MPhil admissions decisions. Individual faculty members cannot make these decisions.
+
+**I will not respond to emails asking about CSC scholarships, acceptance letters, or MPhil admissions.**
+
+We are actively seeking strong and motivated PhD students to join our group! Please read the guidelines below and follow the instructions to apply by email.
 
 ---
 
