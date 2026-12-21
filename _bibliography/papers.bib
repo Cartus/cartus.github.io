@@ -73,6 +73,20 @@
   abstract = {Multi-task post-training can develop domain specialists through independent reinforcement learning (RL) and consolidate their capabilities through multi-teacher on-policy distillation (MOPD). However, standard MOPD generates on-policy student responses and keeps multiple teachers online throughout consolidation, introducing substantial system costs. We view this pipeline as domain-wise exploration followed by cross-domain exploitation. Domain RL produces not only the final specialists, but also the trajectories collected throughout their training. Existing methods primarily use the former while leaving the latter underutilized. We introduce DoubleFree, which reuses these historical trajectories for rollout-free consolidation and precomputes teacher supervision for online-teacher-free student training. To understand why this works, we analyze when updates from historical trajectories can approximate on-policy distillation updates and how combining trajectories across exploration stages can better support an evolving student. DoubleFree requires only minimal changes to existing post-training frameworks. Across math, code, and instruction following on Qwen3-4B, Qwen3-8B, and SmolLM3-3B, DoubleFree achieves 2.99-5.75× consolidation speedups and reduces GPU-hours by 80.9-90.1%, while maintaining comparable multi-domain performance.}
 }
 
+@inproceedings{chen2027codespecbench,
+  abbr={EACL},
+  title={CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation},
+  author={Zaoyu Chen* and Jianbo Dai* and Boyu Zhu and Jingdong Wang and Huiming Wang and Xin Xu and Haoyang Yuan and Zhijiang Guo† and Xiao-Ming Wu†},
+  booktitle={Findings of EACL},
+  year={2027},
+  html = {https://arxiv.org/abs/2604.12268},
+  code = {https://github.com/SparksofAGI/CodeSpecBench},
+  selected = {false},
+  preview = {CodeSpecBench.png},
+  annotation = {* denotes Equal Contribution. † denotes Corresponding Author.},
+  abstract = {Can language models describe what a program should do as reliably as they can write the program itself? CodeSpecBench asks models to turn natural-language requirements into Python functions that check preconditions and postconditions. It evaluates these checks by running them against both valid and invalid behaviors. A correct specification must accept valid behaviors, while a complete one must reject invalid behaviors. Across 15 models, generating specifications proves harder than generating code. Performance drops sharply when models move from individual functions to repository-level tasks, where even the strongest model achieves a pass rate of only 20.2 percent.}
+}
+
 @inproceedings{li2026sas,
   abbr={NeurIPS},
   title={SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking},
