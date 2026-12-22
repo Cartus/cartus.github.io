@@ -95,7 +95,7 @@
   year={2026},
   html = {https://arxiv.org/abs/2612.29132},
   code = {https://github.com/LARK-AI-Lab/Recurva},
-  selected = {false},
+  selected = {true},
   preview = {Recurva.png},
   annotation = {* denotes Core Contributor. † denotes Corresponding Author.},
   abstract = {Recurva lets researchers test whether a system can improve the procedure it uses to learn. An outer loop proposes changes to that procedure and runs the inner loop to measure their effects. Separating calibration feedback from held-out evaluation makes it possible to trace which changes generalize. Experiments on CyberGym and Harvey LAB illustrate how feedback quality and evaluation noise affect the conclusions.}
@@ -109,7 +109,7 @@
   year={2026},
   html = {https://arxiv.org/abs/2605.18703},
   code = {https://github.com/LARK-AI-Lab/EnvFactory},
-  selected = {false},
+  selected = {true},
   preview = {EnvFactory.png},
   annotation = {* denotes Equal Contribution. † denotes Corresponding Author.},
   abstract = {EnvFactory builds stateful tool environments from real resources and checks that their operations execute correctly. It then samples interactions across connected tools and refines user requests to leave intermediate decisions to the agent. Across seven domains, 85 verified environments yield 2,575 trajectories for supervised fine-tuning and reinforcement learning. Qwen3 models trained on these trajectories improve on BFCLv3, MCP-Atlas and conversational benchmarks.}
@@ -123,7 +123,7 @@
   year={2026},
   html = {https://arxiv.org/abs/2606.17682},
   code = {https://github.com/LARK-AI-Lab/Trainee-to-Trainer},
-  selected = {false},
+  selected = {true},
   preview = {TraineeToTrainer.png},
   abstract = {Can a policy design its own next stage of training? In MAPF-FrozenLake, the current model examines failed trajectories, behavior summaries and environment statistics before proposing a new configuration for multi-agent navigation. Experiments with Qwen3-4B show that the trained checkpoint designs better environments than the initial model. Effective revisions target observed failures while preserving settings that already work.}
 }
@@ -559,7 +559,7 @@
   year={2025},
   html       = {https://arxiv.org/pdf/2502.12018},
   code       = {https://github.com/qixucen/atom},
-  selected   = {false},
+  selected   = {true},
   preview = {AoT.png},
   annotation   = {* denotes Equal Contribution. † denotes Corresponding Author.},
   abstract = {Large Language Models (LLMs) achieve superior performance through training-time scaling, and test-time scaling further enhances their capabilities by conducting effective reasoning during inference. However, as the scale of reasoning increases, existing test-time scaling methods suffer from accumulated historical information, which not only wastes computational resources but also interferes with effective reasoning. To address this issue, we observe that complex reasoning can be achieved by solving a series of independent and self-contained subquestions. These subquestions are essentially \textit{atomic questions}, exhibiting the memoryless property similar to Markov processes. Based on this observation, we propose Atom of Thoughts (\our), where each state transition consists of decomposing the current question into a dependency-based directed acyclic graph and contracting its subquestions, forming a simplified question that maintains answer equivalence with the original problem. This answer preservation enables the iterative \textit{decomposition-contraction} process to naturally form a meaningful Markov reasoning process. Furthermore, these atomic states can be seamlessly integrated into existing test-time scaling methods, enabling \our to serve as a plug-in enhancement for improving reasoning capabilities. Experiments across six benchmarks demonstrate the effectiveness of \our both as a standalone framework and a plug-in enhancement. Notably, on HotpotQA, when applied to gpt-4o-mini, \our achieves an \textbf{80.6\%} F1 score, surpassing o3-mini by \textbf{3.4\%} and DeepSeek-R1 by \textbf{10.6\%}.}
