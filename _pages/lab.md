@@ -13,6 +13,7 @@ Check our lab homepage: [LARK Lab (Language Agent Reasoning & Knowledge)](https:
 
 ## Interns/RAs/Visitors
 
+- [Langqi Liu](https://liurunky.github.io/): MS NJU
 - Tengyuan Liu: MS Guangxi AI Academy
 - Chuan Xiao: BS HIT
 
@@ -72,5 +73,4 @@ I was fortunate to work with the following talented students:
 - [Yunlong Feng](https://resume.alongwy.top/#anchor_about): PhD at Harbin Institute of Technology
 - [Zhongzhi Li](https://zzli2022.github.io/): PhD at Institute of Automation, Chinese Academy of Sciences
 - [Yebo Wu](https://scholar.google.com/citations?user=13lFepsAAAAJ&hl=zh-CN&oi=ao): PhD at University of Macau
-- [Langqi Liu](https://liurunky.github.io/): Master at Nanjing University
-- [Boyu Zhu](https://scholar.google.com/citations?view_op=list_works&hl=en&user=F_03MoQAAAAJ): MS University College London
+- [Boyu Zhu](https://scholar.google.com/citations?view_op=list_works&hl=en&user=F_03MoQAAAAJ): Master at University College London
