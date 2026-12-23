@@ -8,11 +8,11 @@ related_posts: false
 
 ### Before You Email
 
+We are actively seeking strong and motivated PhD students to join our group! Please read the guidelines below and follow the instructions to apply by email.
+
 I do not offer China Scholarship Council (CSC) scholarships or issue acceptance letters. The university's admissions committee makes all MPhil admissions decisions. Individual faculty members cannot make these decisions.
 
-**I will not respond to emails asking about CSC scholarships, acceptance letters, or MPhil admissions.**
-
-We are actively seeking strong and motivated PhD students to join our group! Please read the guidelines below and follow the instructions to apply by email.
+**I will not respond to emails asking about CSC scholarships, acceptance letters, or admission to MPhil or other master's programs. I am currently not recruiting interns or RAs.**
 
 ---
 
@@ -64,11 +64,6 @@ I will give priority to applicants who meet the following criteria:
 ### For Research Assistant/Intern/Visitors
 
 **I have already welcomed multiple interns, research assistants, and visitors. At this time, I do not have plans to recruit these additional team members.** I will update this post when these new positions become available.
-
-- My main goal is for the team to focus on a few key research areas. If our interests diverge significantly, it may be challenging for me to provide effective guidance. To ensure I can engage with all students' research, I plan to limit the number of recruits.
-- You can start in the spring without waiting until the fall. If our collaboration goes well, I would be delighted to have you continue as a PhD student. If you're interested in exploring opportunities elsewhere, I would be more than happy to recommend you to other institutions abroad; this year, I’ve already submitted over 30 recommendation letters for two students based on our joint work.
-- Both interns and visitors can work remotely, and time zone differences are not an issue for me, as I’m accustomed to it. We can discuss the specifics and come to an agreement; these roles are more flexible compared to those of PhD students.
-- I strongly encourage active discussion and collaboration within the group, and I hope all students will participate actively in our meetings and share their research findings.
 
 ### For MPhil Students
 
