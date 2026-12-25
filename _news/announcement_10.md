@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Six papers are accepted at [ICLR 2027](https://iclr.cc/) :tada:
+Five papers are accepted at [ICLR 2027](https://iclr.cc/) :tada:
